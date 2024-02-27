@@ -1,3 +1,4 @@
 Welcome to the KVstorageBaseRaft-cpp wiki!
 
-todo。。。
+# 代码过程分享
+加入协程： linkxxx
